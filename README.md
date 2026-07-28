@@ -13,9 +13,9 @@
 </p>
 
 ## 🚀 About Me 
-I'm a data analyst passionate about helping businesses make sense of their data. I enjoy transforming complex, messy datasets into clear stories and actionable insights.
+I'm a Data Analyst who enjoys turning raw data into clear, actionable insights. I work with Excel, SQL, and Power BI to clean, analyze, and visualize data through dashboards that support better decision-making.
 
-My focus is on building dashboards that get used, automating repetitive tasks to free up teams for more interesting problems, and creating models that help businesses plan for the future.
+I'm always learning, building real-world projects, and sharing my work here on GitHub. Feel free to explore my repositories and follow my journey.
 
 When I'm not working with data, I enjoy watching movies and reading. I love the "aha!" moment when data reveals something new and useful.
 
@@ -24,9 +24,10 @@ When I'm not working with data, I enjoy watching movies and reading. I love the 
       
 ## 🔭 What I'm Currently Working On 
 
-- **Project A:** [Brief, one-line description of a project, e.g., Building a sales forecasting model in Python.]  
-- **Project B:** [Brief, one-line description of another project, e.g., Creating an interactive marketing dashboard in Power BI.]
-- **Content Creation:** [e.g., Developing new tutorials on data visualization for my YouTube channel.]
+- **Hotel Booking Analysis:** [Analyzes hotel booking data to identify customer trends and business performance.
+Provides insights to improve occupancy and revenue..]  
+- **Investment Preference Analysis:** [Explores investment choices across different demographic groups.
+Reveals trends that support better financial decision-making.]
 
 ## 🌱 Currently Learning 
 
