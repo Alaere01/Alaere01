@@ -20,7 +20,7 @@ I'm always learning, building real-world projects, and sharing my work here on G
 When I'm not working with data, I enjoy watching movies and reading. I love the "aha!" moment when data reveals something new and useful.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### [🏆 Check Out My Full Portfolio Website](https://your-username.github.io/)
+### [🏆 Check Out My Full Portfolio Website](https://alaere01.github.io/)
       
 ## 🔭 What I'm Currently Working On 
 
