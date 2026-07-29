@@ -12,7 +12,7 @@
   <a href="mailto:ebenezerealaere@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail"></a>
 </p>
 
-## 🚀 About Me 
+##  About Me 
 I'm a Data Analyst who enjoys turning raw data into clear, actionable insights. I work with Excel, SQL, and Power BI to clean, analyze, and visualize data through dashboards that support better decision-making.
 
 I'm always learning, building real-world projects, and sharing my work here on GitHub. Feel free to explore my repositories and follow my journey.
@@ -20,7 +20,7 @@ I'm always learning, building real-world projects, and sharing my work here on G
 When I'm not working with data, I enjoy watching movies and reading. I love the "aha!" moment when data reveals something new and useful.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### [🏆 Check Out My Full Portfolio Website](https://alaere01.github.io/)
+### [ Check Out My Full Portfolio Website](https://alaere01.github.io/)
       
 ## 🔭 What I'm Currently Working On 
 
@@ -29,19 +29,19 @@ Provides insights to improve occupancy and revenue..]
 - **Investment Preference Analysis:** [Explores investment choices across different demographic groups.
 Reveals trends that support better financial decision-making.]
 
-## 🌱 Currently Learning 
+##  Currently Learning 
 
 - Python
 - Data Modelling
 
 
-## 🛠️ Technical Skillset
+##  Technical Skillset
 
 <!-- This section uses Shields.io badges. You can customize them or create your own!-->
 
 #### Data Analysis & Visualization
 <p>
-  <!-- 💡 Go to Shields.io to create your own badges -->
+  <!--  Go to Shields.io to create your own badges -->
   <img src="https://img.shields.io/badge/SQL-Beginner-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL Skill Badge">
   <img src="https://img.shields.io/badge/Power%20BI-Expert-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI Skill Badge">
   <img src="https://img.shields.io/badge/Excel-Expert-217346?style=flat&logo=microsoft-excel&logoColor=white" alt="Excel Skill Badge">
